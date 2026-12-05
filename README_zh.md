@@ -10,6 +10,8 @@
 
 > 橙皮书系列 · 花叔 著
 
+> 📖 **在线网页版阅读（支持目录跳转、章节检索与移动端排版）**：[在 huasheng.ai 免费阅读全书 →](https://www.huasheng.ai/orange-books/hermes-agent/?utm_source=github&utm_medium=readme&utm_campaign=hermes-agent-orange-book)
+
 [Hermes Agent](https://github.com/NousResearch/hermes-agent) 是 [Nous Research](https://hermes-agent.nousresearch.com/) 开源的 AI Agent 框架——第一个出厂就带缰绳、而且缰绳会自己长大的 Agent。
 
 **中文版已更新到第三版（v261020）**，基于 Hermes Agent v0.22.2（「The Threshold Release」）：在 6 月第二版的骨架上新增 Part 2 上手篇五节（安装、第一次对话、教它技能、定时任务与看板、浏览器面板），配 40 张隔离环境真机实测截图，并逐章把过时的数字和默认值改到 v0.22.2。

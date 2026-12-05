@@ -10,6 +10,8 @@
 
 > 橙皮书 (Orange Book) Series · by HuaShu (花叔)
 
+> 📖 **Read Online (Official Web Edition, Chinese — TOC navigation, chapter search & mobile layout):** [Read free on huasheng.ai →](https://www.huasheng.ai/orange-books/hermes-agent/?utm_source=github&utm_medium=readme&utm_campaign=hermes-agent-orange-book)
+
 A hands-on guide to [Hermes Agent](https://github.com/NousResearch/hermes-agent), the open-source AI Agent framework by [Nous Research](https://hermes-agent.nousresearch.com/) — the first agent that ships with its "reins" built in, and the reins grow themselves.
 
 **This is a from-scratch rewrite.** The first edition was based on Hermes v0.7.0. Two months and nine releases later, the product had grown a whole new face — a native desktop app, a full browser dashboard, 23 messaging platforms — so the book is rebuilt around v0.16.0 ("The Surface Release").
